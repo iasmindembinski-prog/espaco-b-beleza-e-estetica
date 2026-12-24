@@ -3,13 +3,16 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Espaço Beleza e Estética">
 <meta property="og:title" content="Espaço B | Sobrancelhas e cílios"><meta property="og:description" content="Sobrancelhas e cílios com atendimento delicado em Uruguaiana, RS. Agende pelo WhatsApp.">
-<meta property="og:image" content="img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="canonical" href="https://prototipo-espacob.netlify.app/">
+<meta property="og:url" content="https://prototipo-espacob.netlify.app/">
+<meta property="og:image" content="https://prototipo-espacob.netlify.app/img/og.jpg">
+<meta property="og:image:secure_url" content="https://prototipo-espacob.netlify.app/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo do Espaço Beleza e Estética em um círculo claro sobre fundo preto">
 <meta name="twitter:card" content="summary_large_image">
-<!-- AO PUBLICAR: troque SEU-DOMINIO, apague a linha og:image acima e tire esta linha e a última deste bloco do comentário
-<link rel="canonical" href="https://SEU-DOMINIO/">
-<meta property="og:url" content="https://SEU-DOMINIO/">
-<meta property="og:image" content="https://SEU-DOMINIO/img/og.jpg">
--->
+<meta name="twitter:image" content="https://prototipo-espacob.netlify.app/img/og.jpg">
+<meta name="twitter:image:alt" content="Logo do Espaço Beleza e Estética em um círculo claro sobre fundo preto">
 <link rel="icon" href="img/icone.png"><link rel="apple-touch-icon" href="img/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BeautySalon", "name": "Espaço Beleza e Estética", "alternateName": "Espaço B", "telephone": "+55-55-99617-8621", "address": {"@type": "PostalAddress", "streetAddress": "Rua General Hipólito, 3276", "addressLocality": "Uruguaiana", "addressRegion": "RS", "addressCountry": "BR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "20:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "17:00"}], "paymentAccepted": "Pix, dinheiro, cartão de crédito, cartão de débito", "sameAs": ["https://www.instagram.com/espacobesteticaebeleza_/"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Serviços", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Design de Sobrancelhas"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Design Estratégico"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Micropigmentação"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Extensão de Cílios"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lash Lifting"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Hydra Gloss Labial"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Epilação Facial"}}]}}</script>
@@ -212,9 +215,32 @@ header{transition:transform .35s}header.some{transform:translateY(-110%)}
   header nav a{font-size:15px;padding:9px 14px}
   :root{--extra:36px}section{scroll-margin-top:124px}#proc,#equipe{scroll-margin-top:0}
 }
+.menu-btn{display:none}
+@media(max-width:767px){
+  html header{flex-wrap:nowrap;padding:8px 14px;gap:10px;background:#0d0d0df2}
+  html header.some{transform:none}
+  html header>a:first-child{margin-right:auto}
+  html header img{width:46px}
+  .menu-btn{display:grid;place-content:center;gap:5px;width:46px;height:46px;flex:none;order:4;border:1px solid #ffffff55;border-radius:14px;background:#ffffff14;cursor:pointer}
+  .menu-btn i{width:22px;height:2px;border-radius:2px;background:#f5f5f5;transition:transform .25s,opacity .2s}
+  .menu-btn[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .menu-btn[aria-expanded=true] i:nth-child(2){opacity:0}
+  .menu-btn[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  html header nav{position:absolute;top:100%;left:0;right:0;width:auto;display:none;flex-direction:column;align-items:stretch;gap:0;padding:6px 14px 14px;overflow:auto;max-height:calc(100svh - 70px);background:#0d0d0df7;border-bottom:1px solid #ffffff33;box-shadow:0 18px 30px #0009;-webkit-mask:none;mask:none}
+  html header nav.aberto{display:flex}
+  html header nav a{font-size:17px;padding:14px 10px;border:0;border-bottom:1px solid #ffffff1f;border-radius:0;background:none;text-align:left}
+  html :root,html{--extra:0px}
+  html section{scroll-margin-top:66px}html #proc,html #equipe{scroll-margin-top:0}
+  /* abertura: foto em cima, texto entrando no degradê */
+  html #top{display:flex;flex-direction:column;gap:0;padding-top:0;padding-bottom:48px}
+  html #top .foto{order:-1;width:calc(100% + 2 * max(6vw,20px));max-width:none;margin:0 calc(-1 * max(6vw,20px));height:52svh;min-height:300px}
+  html #top .foto img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 38%;border-radius:0;-webkit-mask-image:linear-gradient(#000 62%,transparent 98%);mask-image:linear-gradient(#000 62%,transparent 98%)}
+  html #top>div{position:relative;z-index:1;margin-top:-56px}
+  html #top h1{text-shadow:0 2px 18px #000}
+}
 </style><link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:wght@600&family=Figtree:wght@500;700&display=swap" rel="stylesheet"></head><body>
 <div id="intro" aria-hidden="true"><img src="img/logo.webp" alt="" width="1080" height="1080"></div>
-<header><a href="#top"><img src="img/logo.webp" alt="Espaço Beleza e Estética" width="1080" height="1080"></a><nav aria-label="Menu"><a href="#check">Diagnóstico</a><a href="#servicos">Serviços</a><a href="#equipe">Equipe</a><a href="#estudio">Estúdio</a><a href="#duvidas">Dúvidas</a><a href="#agendar">Contato</a></nav><a class="btn" href="https://wa.me/5555996178621?text=Ol%C3%A1%21%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Espa%C3%A7o%20B.">Agendar horário</a></header>
+<header><a href="#top"><img src="img/logo.webp" alt="Espaço Beleza e Estética" width="1080" height="1080"></a><button type="button" class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><nav id="menu" aria-label="Menu"><a href="#check">Diagnóstico</a><a href="#servicos">Serviços</a><a href="#equipe">Equipe</a><a href="#estudio">Estúdio</a><a href="#duvidas">Dúvidas</a><a href="#agendar">Contato</a></nav><a class="btn" href="https://wa.me/5555996178621?text=Ol%C3%A1%21%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Espa%C3%A7o%20B.">Agendar horário</a></header>
 <main>
 <section class="duo" id="top"><div><h1>Realçando sua beleza natural com amor e excelência.</h1><p>Sobrancelhas e cílios com atendimento delicado e personalizado.</p><a class="btn" href="https://wa.me/5555996178621?text=Ol%C3%A1%21%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Espa%C3%A7o%20B.">Vamos agendar um horário?</a><ul class="fatos"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/></svg><span>Somente com<br>hora marcada</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Seg. a sex. 8h às 20h<br>Sábado 8h às 17h</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg><span>Agendamento<br>pelo WhatsApp</span></li></ul></div><figure class="foto"><img src="img/estudio.webp" alt="Interior do estúdio com a logo na parede" width="864" height="1152" fetchpriority="high"></figure></section>
 <div class="mq" aria-hidden="true"><div><span>Design estratégico de sobrancelhas</span><span>Extensão de cílios</span><span>Micropigmentação</span><span>HidraGloss e epilação facial</span><span>Design estratégico de sobrancelhas</span><span>Extensão de cílios</span><span>Micropigmentação</span><span>HidraGloss e epilação facial</span><span>Design estratégico de sobrancelhas</span><span>Extensão de cílios</span><span>Micropigmentação</span><span>HidraGloss e epilação facial</span><span>Design estratégico de sobrancelhas</span><span>Extensão de cílios</span><span>Micropigmentação</span><span>HidraGloss e epilação facial</span></div></div>
@@ -386,8 +412,8 @@ document.addEventListener('securitypolicyviolation', e => { if (/frame|child/.te
   const cartao = (d, i) => `<article class="av-card" style="--g:${[-3, 2, -1.5, 3][i % 4]}deg;animation-delay:${-i * .7}s"><img src="img/equipe/clipe.webp" alt="" width="221" height="232" loading="lazy" decoding="async">
     <span class="av-nota" aria-label="${d.estrelas ? d.estrelas + ' de 5 estrelas' : 'sem nota'}">${'★'.repeat(d.estrelas)}${'☆'.repeat(5 - d.estrelas)}</span><p>${esc(d.texto)}</p>
     <div class="av-quem"><i>${d.estrelas ? esc(d.nome[0]) : '♡'}</i><div><b>${esc(d.nome)}</b><small>${esc(d.servico)}</small></div></div></article>`;
-  [0, 1].forEach(f => {
-    let base = lista.filter((_, i) => lista.length < 4 || i % 2 === f);
+  [0].forEach(() => {                                           // um varal só
+    let base = lista.slice();
     while (base.length < 6) base = base.concat(base);          // a fileira precisa cobrir a tela
     const html = base.map(cartao).join('');
     const fila = document.createElement('div'); fila.className = 'av-fila';
@@ -845,7 +871,7 @@ addEventListener('scroll',()=>{let a;L.forEach(l=>{if($(l.hash).getBoundingClien
   function medir() {
     const cab = document.querySelector('header');
     const mobile = innerWidth < 768;
-    sec.style.setProperty('--eq-cab', (!mobile && cab ? cab.offsetHeight : 0) + 'px');
+    sec.style.setProperty('--eq-cab', (cab ? cab.offsetHeight : 0) + 'px');
     const vw = palco.clientWidth, H = palco.clientHeight;
     const topo = sec.querySelector('.eq-topo');
     const y = topo.offsetTop + topo.offsetHeight + (mobile ? 14 : 24);       // altura do varal
@@ -1168,4 +1194,135 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #c9
   eventos.forEach(e => addEventListener(e, iniciar, { passive: true }));
 })()
 </script>
+<style>
+/* ===== celular: passo a passo, portfólio, avaliações e rodapé ===== */
+.pf-seta,.av-movel{display:none}
+@media(max-width:767px){
+  /* como funciona: o título começa abaixo do menu, que agora fica visível */
+  html #proc .conteudo{padding-top:calc(var(--cab,64px) + 14px)}
+  /* como funciona: só a seta, centralizada na faixa preta de baixo */
+  #proc .palco::after{content:"";position:absolute;left:0;right:0;bottom:0;height:74px;background:linear-gradient(#12121200,#121212 62%);z-index:4;pointer-events:none}
+  html #proc .dica-rolar,html #proc .dica-rolar.subindo{left:50%;right:auto;top:auto;bottom:calc(6px + env(safe-area-inset-bottom,0px));translate:-50% 0;width:44px;height:44px;padding:0;display:grid;place-items:center;background:none;border:0;box-shadow:none;animation:none}
+  html #proc .dica-rolar span{display:none}
+  html #proc .dica-rolar i{height:30px}
+  html #proc .dica-rolar.subindo i{rotate:180deg;order:0;height:30px}
+
+  @media(max-height:620px){ html #proc #trilha{height:29%} html #proc #passos{margin-top:8px} }
+  /* portfólio com setas nos cantos */
+  .pf-palco{position:relative}
+  .pf-palco:focus-within .fila{animation-play-state:paused}
+  .pf-seta{display:grid;place-items:center;position:absolute;top:50%;translate:0 -50%;z-index:5;width:44px;height:44px;border-radius:50%;border:1px solid #fff;background:#fffdfbee;color:#8d4f5e;box-shadow:0 6px 18px #0009;cursor:pointer}
+  .pf-seta svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+  .pf-seta.ant{left:8px}.pf-seta.prox{right:8px}
+
+  /* avaliações: um varal só, um cartão inteiro por vez */
+  #avaliacoes .av-faixas{display:none}
+  #avaliacoes .av-palco .av-seta{top:auto;bottom:0;translate:none}
+  #avaliacoes .av-seta.ant{left:calc(50% - 60px)}#avaliacoes .av-seta.prox{right:calc(50% - 60px)}
+  .av-palco{padding-bottom:56px}
+  .av-movel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 11vw 22px;scrollbar-width:none;position:relative}
+  .av-movel::-webkit-scrollbar{display:none}
+  .av-movel .av-card{width:78vw;margin:0;scroll-snap-align:center;animation:none;transform:none;scale:1}
+  .av-fio{position:absolute;left:0;right:0;top:9px;height:2px;background:linear-gradient(90deg,#8d8f93,#fff,#8d8f93)}
+
+  /* rodapé: menos vão e links alinhados à esquerda */
+  html #contato{padding-bottom:12px}
+  html footer{padding-top:8px;padding-bottom:96px}
+  html .marcao{margin-top:0}
+  html .links a{justify-content:flex-start}
+}
+</style>
+<script>
+/* ===== celular: menu, setas do portfólio e varal único ===== */
+(()=>{
+  const botao = document.querySelector('.menu-btn'), nav = document.getElementById('menu');
+  const menu = abrir => { nav.classList.toggle('aberto', abrir); botao.setAttribute('aria-expanded', abrir); botao.setAttribute('aria-label', abrir ? 'Fechar menu' : 'Abrir menu'); };
+  botao.onclick = () => menu(!nav.classList.contains('aberto'));
+  document.addEventListener('click', e => { if (!e.target.closest('header') || e.target.closest('#menu a')) menu(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('aberto')) { menu(false); botao.focus(); } });
+
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const icone = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+
+  // portfólio: uma foto por toque nas duas fileiras
+  const faixas = document.querySelector('#portfolio .faixas');
+  const palco = document.createElement('div'); palco.className = 'pf-palco';
+  faixas.before(palco); palco.appendChild(faixas);
+  function passar(lado) {
+    const foto = faixas.querySelector('figure');
+    const passo = foto.offsetWidth + 18;
+    if (calmo) { faixas.scrollBy({ left: lado * passo, behavior: 'auto' }); return; }
+    faixas.querySelectorAll('.fila').forEach(fila => {
+      const anim = fila.getAnimations()[0]; if (!anim) return;
+      const dur = anim.effect.getTiming().duration;
+      const sentido = getComputedStyle(fila).animationDirection === 'reverse' ? -1 : 1;
+      const salto = lado * sentido * passo / (fila.offsetWidth / 2) * dur;
+      let feito = 0; const inicio = performance.now();
+      const andar = agora => {
+        const t = Math.min(1, Math.max(0, (agora - inicio) / 400)), alvo = salto * (1 - (1 - t) ** 3);
+        let novo = anim.currentTime + alvo - feito; feito = alvo;
+        while (novo < 0) novo += dur;
+        anim.currentTime = novo;
+        if (t < 1) requestAnimationFrame(andar);
+      };
+      requestAnimationFrame(andar);
+    });
+  }
+  [['ant', -1, 'Foto anterior', 'M15 5l-7 7 7 7'], ['prox', 1, 'Próxima foto', 'M9 5l7 7-7 7']].forEach(([c, lado, nome, d]) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'pf-seta ' + c; b.setAttribute('aria-label', nome); b.innerHTML = icone(d);
+    b.onclick = () => passar(lado); palco.appendChild(b);
+  });
+
+  // avaliações: varal único com os mesmos cartões, sem repetidos
+  const avPalco = document.querySelector('#avaliacoes .av-palco');
+  const movel = document.createElement('div'); movel.className = 'av-movel';
+  const vistos = new Set();
+  avPalco.querySelectorAll('.av-faixas .av-card:not([aria-hidden])').forEach(c => {
+    const chave = c.textContent.trim(); if (vistos.has(chave)) return; vistos.add(chave);
+    movel.appendChild(c.cloneNode(true));
+  });
+  const fio = document.createElement('div'); fio.className = 'av-fio'; fio.setAttribute('aria-hidden', 'true');
+  const trilho = document.createElement('div'); trilho.style.position = 'relative'; trilho.append(fio, movel);
+  trilho.className = 'av-varal-movel';
+  avPalco.prepend(trilho);
+  const cel = matchMedia('(max-width: 767px)');
+  const ajustar = () => { trilho.hidden = !cel.matches; };
+  ajustar(); cel.addEventListener('change', ajustar);
+  avPalco.querySelectorAll('.av-seta').forEach(b => {
+    const noComputador = b.onclick, lado = b.classList.contains('prox') ? 1 : -1;
+    b.onclick = () => {
+      if (!cel.matches) return noComputador();
+      const largura = movel.querySelector('.av-card').offsetWidth + 16, total = movel.children.length;
+      const atual = Math.round(movel.scrollLeft / largura);
+      movel.scrollTo({ left: ((atual + lado + total) % total) * largura, behavior: calmo ? 'auto' : 'smooth' });
+    };
+  });
+})()
+</script>
+<style>
+/* combinados no celular: entram pelos lados em cinza e ganham cor ao chegar neles */
+@media(max-width:767px){
+  #combinados{overflow-x:clip}
+  #combinados .combi.anima li{transition:translate .8s cubic-bezier(.2,.8,.2,1),opacity .6s,filter .9s,scale .6s}
+  #combinados .combi.anima li:not(.on){opacity:0;translate:-90px 0;scale:.94}
+  #combinados .combi.anima li:nth-child(even):not(.on){translate:90px 0}
+  #combinados .combi.anima li.on:not(.cor){filter:grayscale(1);opacity:.75;scale:.95}
+}
+</style>
+<script>
+(()=>{
+  const itens = [...document.querySelectorAll('#combinados .combi li')];
+  const colorir = () => itens.forEach(li => { if (li.getBoundingClientRect().top < innerHeight * .52) li.classList.add('cor'); });
+  addEventListener('scroll', colorir, { passive: true });
+  colorir();
+})()
+</script>
+<style>
+/* rodapé: links alinhados com o título e menos vão antes do ESPAÇO B */
+#contato{padding-bottom:16px}
+#contato .links a{justify-content:flex-start}
+footer{padding-top:8px}
+.marcao{margin-top:0}
+</style>
 </body></html>
