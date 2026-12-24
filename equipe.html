@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Equipe | Espaço B</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:wght@600&family=Figtree:wght@500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0}body{font:500 18px Figtree,sans-serif;overflow-x:clip}</style></head><body>
+<style>
+#equipe{position:relative;height:560vh;padding:0;background:#FAF5F4;color:#2b1d21;scroll-margin-top:0}
+#equipe img{display:block;max-width:none;border-radius:0}
+.eq-palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(ellipse at 40% 65%,#fff 0,#FAF5F4 45%,#f4e6e7 100%)}
+.eq-topo{position:absolute;left:0;right:0;top:calc(var(--eq-cab,0px) + 8px);display:grid;justify-items:center;z-index:3;pointer-events:none}
+#equipe .eq-logo{width:min(520px,44vw,46svh)}
+#equipe h2{margin:2px 0 0;font:600 13px/1.4 Figtree,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#a3606f;text-align:center}
+.eq-trilho{position:absolute;left:0;top:0;width:100%;height:100%;will-change:transform}
+.eq-fio{position:absolute;top:0;overflow:visible;pointer-events:none}
+.eq-item{position:absolute;top:0;left:0}
+.eq-card{position:absolute;width:var(--w);height:calc(var(--w) * 1.172);transform-origin:50% calc(var(--w) * -.18);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:pointer;outline:0}
+.eq-card:focus-visible .eq-polaroid{outline:2px solid #a3606f}
+.eq-polaroid{position:absolute;inset:0;background:#fbfaf7 radial-gradient(#0000000a 1px,transparent 1px) 0 0/4px 4px;border-radius:3px;box-shadow:0 18px 30px -14px #4a2a3055,0 2px 6px #4a2a3022,0 0 calc(46px * var(--f,0)) calc(8px * var(--f,0)) #c9ced8}
+#equipe .eq-foto{position:absolute;left:6.5%;top:6.5%;width:87%;height:74.5%;object-fit:cover;object-position:50% 18%}
+.eq-vazia{display:grid;place-content:center;background:linear-gradient(160deg,#f6e3e6,#eaccd2);color:#8d5c68;font-size:15px}
+.eq-apelido{position:absolute;left:0;right:0;bottom:4%;text-align:center;font:600 calc(var(--w) * .1)/1.2 "Dancing Script",cursive;color:#4a343a}
+#equipe .eq-clipe{position:absolute;width:31%;left:34.5%;top:calc(var(--w) * -.205);z-index:2;filter:drop-shadow(0 5px 4px #4a2a3033)}
+#equipe .eq-peca{position:absolute;z-index:1;filter:drop-shadow(3px 7px 6px #4a2a3040);pointer-events:none;will-change:transform}
+.eq-bio{position:absolute}
+#equipe .eq-card img{-webkit-user-drag:none}
+#equipe .eq-voltar{margin-top:16px;padding:11px 22px;border:1px solid #fff;border-radius:99px;background:linear-gradient(135deg,#f6dbe1,#d8a7b1 60%,#c98e9b);color:#2a1a1e;font:700 .95rem/1 inherit;font-family:inherit;cursor:pointer;box-shadow:0 0 18px #e8a9ba8c;transition:scale .25s,box-shadow .25s}
+#equipe .eq-voltar:hover,#equipe .eq-voltar:focus-visible{scale:1.06;box-shadow:0 0 28px #e88fa6c7}
+@media(max-width:767px){#equipe .eq-voltar{margin-top:10px;padding:10px 18px;font-size:.88rem}}
+.eq-dica{position:absolute;bottom:30px;left:0;right:0;margin:0 auto;width:max-content;max-width:100%;text-align:center;font-size:14px;color:#8d6a72;opacity:0;pointer-events:none}
+.eq-guia{position:absolute;top:18px;right:calc(100% + 12px);height:1px;background:#8d6a72;transform-origin:left}
+.eq-guia::before{content:"";position:absolute;left:-3px;top:-3px;width:7px;height:7px;border-radius:50%;background:#8d6a72}
+#equipe .eq-bio h3{font:600 clamp(1.35rem,2.2vw,2rem)/1.2 "Playfair Display",serif;margin:0}
+#equipe .eq-bio p{font-size:clamp(.92rem,1.15vw,1.1rem);line-height:1.55;margin-top:8px}
+#equipe .eq-bio .eq-esp{color:#a3606f;font-weight:700}
+.eq-nav{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:10px;z-index:4}
+.eq-nav button{width:34px;height:10px;border:0;border-radius:9px;background:#d9c4c8;cursor:pointer;transition:.3s}
+.eq-nav button[aria-current=true]{width:58px;background:#b97f8c}
+@media(max-width:767px){
+.eq-bio{text-align:center}.eq-guia{top:auto;bottom:calc(100% + 2px);left:50%;right:auto;width:1px!important;height:14px}.eq-guia::before{display:none}
+#equipe .eq-bio p{font-size:.9rem;line-height:1.45;margin-top:5px}#equipe .eq-bio h3{font-size:1.35rem}
+#equipe .eq-logo{width:min(90vw,38svh)}#equipe h2{font-size:11px}}
+</style>
+<section id="equipe" aria-label="Quem cuida do seu olhar"><div class="eq-palco">
+<div class="eq-topo"><img class="eq-logo" src="img/equipe/logo.png" alt="Espaço Beleza e Estética"><h2>Quem cuida do seu olhar</h2></div>
+<div class="eq-trilho">
+  <svg class="eq-fio" aria-hidden="true"><defs><linearGradient id="eq-prata" gradientUnits="userSpaceOnUse" y1="0" y2="0"><stop offset="0" stop-color="#aab2bf" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#aab2bf" stop-opacity="0"/></linearGradient></defs>
+  <path class="eq-linha" fill="none" stroke="#5d444a" stroke-width="2"/><path class="eq-luz" fill="none" stroke="url(#eq-prata)" stroke-width="5" stroke-linecap="round" style="filter:drop-shadow(0 0 5px #8f9bb0) drop-shadow(0 0 12px #c5cddb)"/></svg>
+  <!-- INTEGRANTE 1: troque a foto (src), o apelido e a bio abaixo -->
+  <div class="eq-item">
+    <div class="eq-card" role="button" tabindex="0" aria-label="Ver Brenda Broglio">
+      <div class="eq-polaroid"><img class="eq-foto" src="img/brenda.jpg" alt="Brenda Broglio"><span class="eq-apelido">Brenda</span></div>
+      <img class="eq-clipe" src="img/equipe/clipe.png" alt=""><img class="eq-peca" data-d="22" src="img/equipe/paquimetro.png" alt="" style="left:80%;top:-7%;width:38%"><img class="eq-peca" data-d="18" src="img/equipe/navalha.png" alt="" style="left:-12%;top:66%;width:27%">
+    </div>
+    <div class="eq-bio"><i class="eq-guia"></i><h3>Brenda Broglio</h3><p class="eq-esp">Design Estratégico · Micropigmentação · Epilação Facial</p><p>Fundadora do Espaço B, designer de sobrancelhas há mais de 6 anos. Começou na beleza aos 19 e cuida de cada olhar com delicadeza.</p><button type="button" class="eq-voltar">← Voltar para o varal</button></div>
+  </div>
+  <!-- INTEGRANTE 2: troque a foto (src), o apelido e a bio abaixo -->
+  <div class="eq-item">
+    <div class="eq-card" role="button" tabindex="0" aria-label="Ver Janine Herrera">
+      <div class="eq-polaroid"><img class="eq-foto" src="img/janine.jpg" alt="Janine Herrera"><span class="eq-apelido">Janine</span></div>
+      <img class="eq-clipe" src="img/equipe/clipe.png" alt=""><img class="eq-peca" data-d="24" src="img/equipe/pincas.png" alt="" style="left:-17%;top:9%;width:29%"><img class="eq-peca" data-d="26" src="img/equipe/escovinha.png" alt="" style="left:89%;top:66%;width:22%">
+    </div>
+    <div class="eq-bio"><i class="eq-guia"></i><h3>Janine Herrera</h3><p class="eq-esp">Extensão de Cílios · Lash Design</p><p>Lash designer há 5 anos, especialista em Volume Brasileiro e Egípcio 6D, com atenção ao conforto e à saúde dos fios.</p><button type="button" class="eq-voltar">← Voltar para o varal</button></div>
+  </div>
+  <!-- INTEGRANTE 3: troque a foto (src), o apelido e a bio abaixo -->
+  <div class="eq-item">
+    <div class="eq-card" role="button" tabindex="0" aria-label="Ver Nome da integrante">
+      <div class="eq-polaroid"><div class="eq-foto eq-vazia">Foto aqui</div><span class="eq-apelido">Seu nome</span></div>
+      <img class="eq-clipe" src="img/equipe/clipe.png" alt=""><img class="eq-peca" data-d="24" src="img/equipe/gloss.png" alt="" style="left:-10%;top:17%;width:19%"><img class="eq-peca" data-d="22" src="img/equipe/pente.png" alt="" style="left:84%;top:60%;width:28%">
+    </div>
+    <div class="eq-bio"><i class="eq-guia"></i><h3>Nome da integrante</h3><p class="eq-esp">Hidra Gloss · Cuidados Labiais</p><p>Espaço para contar a história dela: tempo de experiência e o jeito de cuidar de cada cliente.</p><button type="button" class="eq-voltar">← Voltar para o varal</button></div>
+  </div>
+</div>
+<p class="eq-dica">Clique ou toque em uma foto para conhecer</p>
+<div class="eq-nav" aria-label="Escolher integrante"></div>
+</div></section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(() => {
+  const sec = document.querySelector('#equipe'), palco = sec.querySelector('.eq-palco'), trilho = sec.querySelector('.eq-trilho');
+  const itens = [...sec.querySelectorAll('.eq-item')], fio = sec.querySelector('.eq-fio'), grad = sec.querySelector('#eq-prata');
+  const nav = sec.querySelector('.eq-nav'), calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const n = itens.length, estado = { p: 0 };
+  let passo = 0, foco = 0, centros = [], largura = 0, varal = 0;
+
+  function medir() {
+    const cab = document.querySelector('header');
+    const mobile = innerWidth < 768;
+    sec.style.setProperty('--eq-cab', (!mobile && cab ? cab.offsetHeight : 0) + 'px');
+    const vw = palco.clientWidth, H = palco.clientHeight;
+    const topo = sec.querySelector('.eq-topo');
+    const y = topo.offsetTop + topo.offsetHeight + (mobile ? 14 : 24);       // altura do varal
+    const bioH = mobile ? Math.max(...itens.map(i => i.querySelector('.eq-bio').offsetHeight)) : 0;
+    const w = Math.max(150, mobile ? Math.min(vw * .68, (H - y - bioH - 86) / 1.4)
+                                   : Math.min(vw * .28, (H - y - 92) / 1.42, 420));
+    sec.style.setProperty('--w', w + 'px');
+    largura = w; varal = y;
+    foco = mobile ? vw / 2 : vw * .36;
+    passo = mobile ? vw * .84 : vw * .62;
+    const topoCard = y + w * .18;
+    centros = itens.map((_, i) => i * passo);
+    itens.forEach((item, i) => {
+      const card = item.querySelector('.eq-card'), bio = item.querySelector('.eq-bio');
+      card.style.left = centros[i] - w / 2 + 'px'; card.style.top = topoCard + 'px';
+      if (mobile) {
+        bio.style.width = vw - 44 + 'px';
+        bio.style.left = centros[i] - (vw - 44) / 2 + 'px';
+        bio.style.top = topoCard + w * 1.172 + 24 + 'px';
+      } else {
+        bio.style.width = Math.min(320, vw * .24) + 'px';
+        bio.style.left = centros[i] + w * .84 + 'px';
+        bio.style.top = topoCard + w * .36 + 'px';
+        item.querySelector('.eq-guia').style.width = w * .3 - 12 + 'px';
+      }
+    });
+    render();
+  }
+
+  // Varal: fio com barriga entre os clipes e voltinhas nas pontas
+  function desenharFio(xs, ys, m, vw) {
+    const volta = (x, y) => `C ${x + 45} ${y + 4}, ${x + 40} ${y - 46}, ${x + 14} ${y - 40} C ${x - 12} ${y - 34}, ${x + 16} ${y + 12}, ${x + 70} ${y + 6}`;
+    const y0 = ys[0], y1 = ys[n - 1], a = xs[0] - m, b = xs[n - 1] + m * .8;
+    let d = `M ${a - vw} ${y0 - 20} Q ${a - vw / 2} ${y0 + 30} ${a} ${y0} ${volta(a, y0)} Q ${xs[0] - m * .35} ${y0 + 16} ${xs[0]} ${y0}`;
+    for (let i = 1; i < n; i++) d += ` Q ${(xs[i - 1] + xs[i]) / 2} ${(ys[i - 1] + ys[i]) / 2 + 34} ${xs[i]} ${ys[i]}`;
+    d += ` Q ${(xs[n - 1] + b) / 2} ${y1 + 30} ${b} ${y1} ${volta(b, y1)} Q ${b + vw / 2} ${y1 + 30} ${b + vw} ${y1 - 24}`;
+    fio.setAttribute('width', 1); fio.setAttribute('height', 1);
+    sec.querySelector('.eq-linha').setAttribute('d', d);
+    sec.querySelector('.eq-luz').setAttribute('d', d);
+  }
+
+  const FOCO_DE = .2, FOCO_ATE = .72;   // antes e depois desse trecho: todas lado a lado
+  const mix = (a, b, t) => a + (b - a) * t;
+  const suave = t => { t = Math.min(1, Math.max(0, t)); return t * t * (3 - 2 * t); };
+  const cartoes = itens.map(i => i.querySelector('.eq-card'));
+  const fisica = cartoes.map(() => ({ a: 0, v: 0, hover: 0, arrasto: null }));
+  const visual = cartoes.map((_, k) => ({ x: 0, y: 0, s: 1, base: [-3.5, 2.5, -1.5][k % 3] }));
+  let galeria = 0, posAntes = 0;
+
+  function render() {
+    const vw = palco.clientWidth, H = palco.clientHeight, mobile = innerWidth < 768;
+    // cada integrante "descansa" no foco antes de a câmera seguir
+    const bruto = Math.min(1, Math.max(0, (estado.p - FOCO_DE) / (FOCO_ATE - FOCO_DE))) * (n - 1), i0 = Math.min(Math.floor(bruto), n - 2);
+    const pos = i0 + suave((bruto - i0 - .18) / .64);
+    galeria = Math.max(1 - suave((estado.p - .05) / .13), suave((estado.p - .76) / .15));
+    const g = galeria, w = largura;
+    const tx = foco - pos * passo;
+    trilho.style.transform = `translate3d(${tx}px,0,0)`;
+
+    const vao = vw * (mobile ? .325 : .29);
+    const sG = mobile ? vw * .292 / w : Math.min(1, vao / (w * 1.32));
+    const desce = Math.max(0, (H - varal - w * sG * 1.4 - 70) * .42);
+    const xs = [], ys = [];
+
+    itens.forEach((item, k) => {
+      const d = Math.min(1, Math.abs(k - pos)), f = 1 - d;
+      const card = cartoes[k], bio = item.querySelector('.eq-bio'), vis_ = visual[k];
+      // posição: do foco (uma por vez) até a fila lado a lado
+      const atual = centros[k] + tx, alvo = vw / 2 + (k - (n - 1) / 2) * vao;
+      vis_.x = (alvo - atual) * g;
+      vis_.y = (desce + (mobile && k === 1 ? w * sG * .22 : 0)) * g;
+      vis_.s = mix(.9 + .14 * f, sG, g);
+      xs[k] = centros[k] + vis_.x; ys[k] = varal + vis_.y;
+      fisica[k].v += (pos - posAntes) * 14;           // o vento da câmera faz balançar
+
+      card.style.opacity = mix(1 - .5 * d, 1, g);
+      const desfoque = d * (1 - g);
+      card.style.filter = calmo || desfoque < .02 ? 'none' : `blur(${2.5 * desfoque}px) saturate(${1 - .5 * desfoque})`;
+      card.style.setProperty('--f', Math.max(f * (1 - g), fisica[k].hover).toFixed(2));
+      const vis = Math.max(0, 1 - d * 2.6) * Math.max(0, 1 - g * 3);
+      bio.style.opacity = vis; bio.style.visibility = vis ? 'visible' : 'hidden';
+      bio.style.translate = `${(1 - vis) * 24}px 0`;
+      item.querySelector('.eq-guia').style.scale = `${vis} 1`;
+      // no celular, as ferramentas saem da fila para as fotos aparecerem
+      item.querySelectorAll('.eq-peca').forEach(p => p.style.opacity = mobile ? 1 - g : 1);
+      // parallax das ferramentas
+      item.querySelectorAll('.eq-peca').forEach((p, j) => {
+        const prof = calmo ? 0 : +p.dataset.d * (k - pos) * (1 - g);
+        p.style.transform = `translate(${prof * 2.2}px, ${prof * (j % 2 ? .7 : -.7)}px) rotate(${prof * (j % 2 ? .25 : -.25)}deg)`;
+      });
+    });
+    posAntes = pos;
+
+    desenharFio(xs, ys, mix(passo * .5, vao * .62, g), vw);
+    const luz = xs[0] - 120 + estado.p * (xs[n - 1] - xs[0] + 240);
+    grad.setAttribute('x1', luz - 170); grad.setAttribute('x2', luz + 170);
+    const marcado = g > .5 ? 0 : Math.round(pos) + 1;
+    [...nav.children].forEach((b, k) => b.setAttribute('aria-current', k === marcado));
+    sec.querySelector('.eq-dica').style.opacity = g;
+    pintar();
+  }
+
+  function pintar() {
+    cartoes.forEach((card, k) => {
+      const v = visual[k], s = fisica[k];
+      card.style.transform = `translate(${v.x}px,${v.y}px) rotate(${v.base * (1 - galeria * .5) + s.a}deg) scale(${v.s * (1 + .07 * s.hover)})`;
+    });
+  }
+
+  // Balanço (pêndulo preso no varal)
+  let rodando = false, antes = 0;
+  function balancar(agora) {
+    if (!rodando) return;
+    const dt = Math.min(.033, (agora - antes) / 1000 || .016); antes = agora;
+    fisica.forEach((s, k) => {
+      if (s.arrasto === null) {
+        const brisa = Math.sin(agora / 900 + k * 2.1) * 2.4 * galeria;
+        s.v += ((brisa - s.a) * 22 - s.v * 1.7) * dt;
+        s.a += s.v * dt;
+      }
+      s.a = Math.max(-16, Math.min(16, s.a));
+    });
+    pintar();
+    requestAnimationFrame(balancar);
+  }
+  new IntersectionObserver(([e]) => {
+    if (e.isIntersecting && !rodando && !calmo) { rodando = true; requestAnimationFrame(balancar); }
+    else if (!e.isIntersecting) rodando = false;
+  }).observe(sec);
+
+  // Clique/toque: no foco leva até a integrante; na fila, balança
+  const irPara = k => {
+    const p = k < 0 ? 0 : k >= n ? 1 : FOCO_DE + (FOCO_ATE - FOCO_DE) * k / (n - 1);
+    scrollTo({ top: sec.offsetTop + (sec.offsetHeight - innerHeight) * p, behavior: 'smooth' });
+  };
+  for (let k = -1; k < n; k++) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('aria-label', k < 0 ? 'Ver todas' : 'Integrante ' + (k + 1)); b.onclick = () => irPara(k);
+    nav.appendChild(b);
+  }
+  let origem = 0;                  // de qual ponta do varal a pessoa veio
+  sec.querySelectorAll('.eq-voltar').forEach(b => b.onclick = () => { irPara(origem ? n : -1); origem = 0; });
+  cartoes.forEach((card, k) => {
+    const s = fisica[k]; let inicio = 0, andou = 0, ultimo = 0;
+    const empurrar = x => { s.v += (x < card.getBoundingClientRect().left + card.getBoundingClientRect().width / 2 ? -1 : 1) * 45; };
+    card.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse' && galeria > .5) { s.hover = 1; empurrar(e.clientX); render(); } });
+    card.addEventListener('pointerleave', () => { s.hover = 0; render(); });
+    card.addEventListener('pointerdown', e => { inicio = ultimo = e.clientX; andou = 0; s.arrasto = s.a; card.setPointerCapture(e.pointerId); });
+    card.addEventListener('pointermove', e => {
+      if (s.arrasto === null) { if (galeria > .5) s.v += (ultimo - e.clientX) * .6; ultimo = e.clientX; return; }
+      andou = e.clientX - inicio;
+      s.v = (ultimo - e.clientX) * 8; ultimo = e.clientX;
+      s.a = Math.max(-16, Math.min(16, s.arrasto - andou / 6));
+    });
+    const soltar = e => {
+      if (s.arrasto === null) return;
+      s.arrasto = null;
+      if (e.type === 'pointerup' && Math.abs(andou) < 8) { s.hover = 0; origem = estado.p > .6; irPara(k); }   // clique: aproxima nela
+    };
+    card.addEventListener('pointerup', soltar);
+    card.addEventListener('pointercancel', soltar);
+    card.onkeydown = e => { if (e.key === 'Enter') irPara(k); };
+  });
+
+  gsap.registerPlugin(ScrollTrigger);
+  medir();
+  gsap.to(estado, { p: 1, ease: 'none', onUpdate: render,
+    scrollTrigger: { trigger: '#equipe', start: 'top top', end: 'bottom bottom', scrub: .6, refreshPriority: 1 } });
+  addEventListener('resize', medir);
+  addEventListener('load', medir);
+  document.fonts?.ready.then(medir);
+  sec.querySelector('.eq-logo').addEventListener('load', medir);
+})();
+</script>
+<style>.dica-rolar i{position:relative;width:1px}.dica-rolar i::before{content:"";position:absolute;left:-3px;top:0;width:7px;height:7px;border-radius:50%;animation:dica-desce 1.6s ease-in-out infinite}.dica-rolar i::after{content:"";position:absolute;left:-4px;bottom:0;width:7px;height:7px;border:solid;border-width:0 1.5px 1.5px 0;rotate:45deg}@keyframes dica-desce{0%{translate:0 0;opacity:0}20%{opacity:1}100%{translate:0 15px;opacity:0}}</style>
+<style>
+/* convite para rolar na equipe (desce e sobe) */
+.dica-rolar.subindo i{rotate:180deg}
+/* só a seta, centralizada acima da frase e dos tracinhos */
+#equipe .dica-rolar{position:absolute;z-index:6;left:calc(50% - 16px);bottom:calc(54px + env(safe-area-inset-bottom,0px));width:32px;height:32px;display:grid;place-items:center;padding:0;border:0;background:none;color:#a3606f;cursor:pointer}
+#equipe .dica-rolar span{display:none}
+#equipe .dica-rolar i{height:24px;background:linear-gradient(#a3606f00,#a3606f)}
+#equipe .dica-rolar i::before{background:#d8849a;box-shadow:0 0 10px 3px #f3a9bd}
+#equipe .dica-rolar i::after{border-color:#a3606f}
+#equipe .dica-rolar.subindo i{rotate:180deg}
+@media(prefers-reduced-motion:reduce){#equipe .dica-rolar i::before{animation:none}}
+</style>
+<script>(()=>{
+  const sec = document.querySelector('#equipe'), palco = sec.querySelector('.eq-palco');
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'dica-rolar'; b.innerHTML = '<span></span><i></i>';
+  palco.appendChild(b);
+  const paradas = [0, .2, .46, .72, 1];          // três juntas, uma, outra, outra, três juntas
+  let subindo = false, ultimoY = scrollY, p = 0;
+  function ler() {
+    if (Math.abs(scrollY - ultimoY) > 2) { subindo = scrollY < ultimoY; ultimoY = scrollY; }
+    const r = sec.getBoundingClientRect();
+    p = Math.min(1, Math.max(0, -r.top / (r.height - palco.offsetHeight)));
+    const fim = subindo ? p < .08 : p > .9;
+    const celular = innerWidth < 768;
+    b.classList.toggle('subindo', subindo);
+    b.querySelector('span').textContent = celular ? (subindo ? 'Suba' : 'Role')
+      : fim ? (subindo ? 'Continue subindo' : 'Continue descendo') : (subindo ? 'Role para voltar' : 'Role para conhecer');
+    b.setAttribute('aria-label', subindo ? 'Voltar' : 'Avançar');
+  }
+  b.onclick = () => {
+    const topo = sec.getBoundingClientRect().top + scrollY, curso = sec.offsetHeight - palco.offsetHeight;
+    const alvo = subindo ? [...paradas].reverse().find(x => x < p - .04) : paradas.find(x => x > p + .04);
+    const y = alvo !== undefined ? topo + curso * alvo : subindo ? topo - palco.offsetHeight : topo + sec.offsetHeight;
+    scrollTo({ top: y, behavior: 'smooth' });
+  };
+  addEventListener('scroll', ler, { passive: true });
+  addEventListener('resize', ler);
+  ler();
+})()</script>
+</body></html>
